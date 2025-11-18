@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/eduardoramos08/backEndLivraria.git"
+    "url": "git+https://github.com/Renato2248/Back-end-Livraria.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/eduardoramos08/backEndLivraria/issues"
+    "url": "https://github.com/Renato2248/Back-end-Livraria/issues"
   },
-  "homepage": "https://github.com/eduardoramos08/backEndLivraria#readme",
+  "homepage": "https://github.com/Renato2248/Back-end-Livraria#readme",
   "dependencies": {
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
